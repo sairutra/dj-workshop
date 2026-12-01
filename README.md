@@ -14,6 +14,8 @@ https://manual.mixxx.org/2.5/en/chapters/advanced_topics#advanced-keyboard
 
 # Get music
 
-unzip music.zip to get access to music for workshop
+Go to this Google drive in order to download the music you can use during the workshop:
+
+https://drive.google.com/drive/folders/1eHh0FO7Ui3Ck5eDKjC_t4ryqKjZmjYRU?usp=drive_link
 
 
